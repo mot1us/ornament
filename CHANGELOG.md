@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.7
+
+- Refresh the app description for a small integration test.
+
 ## 0.10.6
 
 - Keep wish lists editable through finalization and email preparation. Capture the latest saved lists and close editing when match emails are dispatched; show a festive read-only page while preserving personal list and match access.
